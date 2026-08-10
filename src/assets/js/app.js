@@ -120,30 +120,33 @@ let barInterval = setInterval(()=>{
         });
         imagesLoaded(document.querySelectorAll(`img`), () =>{
             gsap.to(`.loading`,{
-                delay: 2,
-                duration: 2,
-                zIndex: 2,
+                delay: 0,
+                duration: 1,
+                zIndex: -1,
                 background: `transparent`,
-                opacity: 0.5,
+                opacity: 0,
+                onComplete: () => {
+                    document.querySelector('.loading').style.display = 'none';
+                }
             });
             gsap.to(`.loading__svg`,{
-                delay: 2,
-                duration: 100,
-                rotate: "360deg"
+                delay: 0,
+                duration: 1,
+                opacity: 0
             });
             gsap.to(`header`, {
                 duration: 1,
-                delay: 2,
+                delay: 0.5,
                 top: 0,
             });
             gsap.to(`.socials`, {
                 duration: 1,
-                delay: 2.5,
+                delay: 1,
                 bottom: "10rem",
             });
             gsap.to(`.scrollDown`, {
                 duration: 1,
-                delay: 3,
+                delay: 1.5,
                 bottom: "3rem",
             });
             setTimeout(()=>{
@@ -158,7 +161,7 @@ let barInterval = setInterval(()=>{
                 };
                 let pageSmoothScroll = Scrollbar.init(document.body,options);
                 pageSmoothScroll.track.xAxis.element.remove();
-            },2);
+            }, 200);
         });
     }
 },20);
