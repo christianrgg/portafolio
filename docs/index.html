@@ -548,6 +548,30 @@
       animation-delay: 1.95s;
     }
 
+    g:nth-of-type(5)>.globe-pinb .globe-pulse {
+      animation-delay: 0.35s;
+    }
+
+    g:nth-of-type(6)>.globe-pinb .globe-pulse {
+      animation-delay: 0.95s;
+    }
+
+    g:nth-of-type(7)>.globe-pinb .globe-pulse {
+      animation-delay: 1.55s;
+    }
+
+    g:nth-of-type(8)>.globe-pinb .globe-pulse {
+      animation-delay: 2.15s;
+    }
+
+    g:nth-of-type(9)>.globe-pinb .globe-pulse {
+      animation-delay: 0.5s;
+    }
+
+    g:nth-of-type(10)>.globe-pinb .globe-pulse {
+      animation-delay: 1.75s;
+    }
+
     .globe-pinb {
       transform-box: fill-box;
       transform-origin: center;
@@ -556,6 +580,14 @@
     .globe-tag {
       transform-box: fill-box;
       transform-origin: left center;
+    }
+
+    .globe-tag--left {
+      transform-origin: right center;
+    }
+
+    .globe-tag--down {
+      transform-origin: center top;
     }
 
     .globe-label {
@@ -2177,7 +2209,7 @@
       .hero__globe {
         width: 170vw;
         left: -36vw;
-        top: calc(var(--nav-h) - 36vw);
+        top: calc(var(--nav-h) - 28vw);
         transform: none;
       }
 
@@ -2199,11 +2231,19 @@
       }
 
       .globe-pinb {
-        transform: scale(1.6);
+        transform: scale(1.45);
+      }
+
+      .globe-pinb--sm {
+        transform: scale(1.2);
       }
 
       .globe-tag {
-        transform: scale(1.7);
+        transform: scale(1.45);
+      }
+
+      .globe-tag--sm {
+        transform: scale(1.22);
       }
 
       .hero__inner {
@@ -2328,8 +2368,8 @@
 
       .hero__globe {
         width: 232vw;
-        left: -47vw;
-        top: calc(var(--nav-h) - 52vw);
+        left: -42vw;
+        top: calc(var(--nav-h) - 40vw);
       }
 
       .hero__inner {
@@ -2337,11 +2377,19 @@
       }
 
       .globe-pinb {
-        transform: scale(2);
+        transform: scale(1.6);
+      }
+
+      .globe-pinb--sm {
+        transform: scale(1.28);
       }
 
       .globe-tag {
-        transform: scale(2.2);
+        transform: scale(1.55);
+      }
+
+      .globe-tag--sm {
+        transform: scale(1.22);
       }
 
       .badge {
@@ -2614,7 +2662,7 @@
           <use href="#gdots" stroke="#12bcd2" stroke-width="9.2" stroke-linecap="round"
             transform="translate(-2.4 -2.4)" />
           <path class="globe-arcs"
-            d="M1069 777L1074 778L1079 778L1085 780L1090 782L1096 786L1101 791L1107 797L1112 805L1118 815L1124 827L1129 841L1135 857L1141 875L1147 894L1153 915L1159 937L1165 961L1171 985L1177 1010L1183 1036M1069 777L1086 783L1104 788L1121 795L1139 803L1157 812L1175 823L1193 835L1211 849L1230 866L1248 884L1267 904L1285 927L1304 951L1323 977L1342 1005L1360 1035L1379 1065L1398 1097L1417 1130L1436 1162M1069 777L1081 803L1093 829L1105 856L1118 884L1131 915L1145 947L1159 981L1173 1017L1187 1055L1202 1096L1217 1138L1232 1183L1248 1230L1263 1279L1279 1329L1296 1381L1312 1433L1328 1487L1345 1541L1362 1596"
+            d="M1069 777L1074 778L1080 779L1085 780L1091 782L1097 786L1102 791L1108 797L1114 806L1120 816L1126 828L1132 842L1138 858L1144 876L1150 895L1156 916L1162 939L1168 962L1174 987L1181 1012L1187 1037M1069 777L1086 783L1104 788L1121 795L1139 803L1157 812L1175 823L1193 835L1211 849L1230 866L1248 884L1267 904L1285 927L1304 951L1323 977L1342 1005L1360 1035L1379 1065L1398 1097L1417 1130L1436 1162M1069 777L1081 803L1093 829L1105 856L1118 884L1131 915L1145 947L1159 981L1173 1017L1187 1055L1202 1096L1217 1138L1232 1183L1248 1230L1263 1279L1279 1329L1296 1381L1312 1433L1328 1487L1345 1541L1362 1596M1069 777L1069 761L1069 746L1069 730L1068 715L1066 701L1064 687L1061 674L1057 662L1052 651L1045 641L1038 632L1029 624L1020 616L1009 610L997 604L985 599L972 595L959 591L945 588L931 585M1069 777L1054 756L1039 736L1024 716L1009 697L993 680L978 664L963 649L948 637L932 627L917 618L901 612L885 608L869 606L853 605L837 607L821 610L805 614L789 619L773 626L757 632M1069 777L1059 763L1049 750L1039 737L1029 724L1019 712L1009 702L998 692L988 684L977 678L967 672L956 668L945 666L934 665L922 665L911 667L899 669L888 672L876 677L865 681L853 686M1069 777L1059 770L1050 762L1041 755L1031 748L1022 742L1013 736L1003 731L994 727L985 724L976 722L967 720L957 719L948 720L939 721L930 722L921 724L912 727L903 730L894 734L885 738M1069 777L1056 775L1044 773L1032 771L1019 770L1007 768L995 767L982 767L970 767L958 767L946 768L934 770L922 771L910 774L898 777L886 780L874 783L862 787L850 792L838 796L827 800M1069 777L1058 785L1046 792L1035 799L1024 806L1013 812L1002 817L990 822L979 827L968 830L957 833L946 835L935 836L925 837L914 836L903 836L892 834L881 832L871 830L860 828L849 825"
             fill="none" stroke="#000" stroke-opacity=".38" stroke-width="2.4" stroke-linecap="round" />
           <g transform="translate(1069 777)">
             <g class="globe-pinb">
@@ -2623,7 +2671,7 @@
               <circle r="4.5" fill="#000" />
             </g>
           </g>
-          <g transform="translate(1183 1036)">
+          <g transform="translate(1187 1037)">
             <g class="globe-pinb">
               <circle class="globe-pulse" r="13" fill="#fff" />
               <circle r="12" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="2" />
@@ -2641,28 +2689,100 @@
               <circle r="12" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="2" />
             </g>
           </g>
-          <g transform="translate(1089 777)">
-            <g class="globe-tag">
-              <rect y="-15" width="47" height="30" fill="#000" /><text x="23.4" y="6.4" text-anchor="middle"
-                class="globe-label">MX</text>
+          <g transform="translate(931 585)">
+            <g class="globe-pinb">
+              <circle class="globe-pulse" r="13" fill="#fff" />
+              <circle r="12" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="2" />
             </g>
           </g>
-          <g transform="translate(1203 1036)">
+          <g transform="translate(757 632)">
+            <g class="globe-pinb globe-pinb--sm">
+              <circle class="globe-pulse" r="10.5" fill="#fff" />
+              <circle r="9.5" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="1.8" />
+            </g>
+          </g>
+          <g transform="translate(853 686)">
+            <g class="globe-pinb globe-pinb--sm">
+              <circle class="globe-pulse" r="10.5" fill="#fff" />
+              <circle r="9.5" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="1.8" />
+            </g>
+          </g>
+          <g transform="translate(885 738)">
+            <g class="globe-pinb globe-pinb--sm">
+              <circle class="globe-pulse" r="10.5" fill="#fff" />
+              <circle r="9.5" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="1.8" />
+            </g>
+          </g>
+          <g transform="translate(827 800)">
+            <g class="globe-pinb globe-pinb--sm">
+              <circle class="globe-pulse" r="10.5" fill="#fff" />
+              <circle r="9.5" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="1.8" />
+            </g>
+          </g>
+          <g transform="translate(849 825)">
+            <g class="globe-pinb globe-pinb--sm">
+              <circle class="globe-pulse" r="10.5" fill="#fff" />
+              <circle r="9.5" fill="#fff" stroke="#000" stroke-opacity=".18" stroke-width="1.8" />
+            </g>
+          </g>
+          <g transform="translate(1089 777)">
             <g class="globe-tag">
-              <rect y="-15" width="47" height="30" fill="#000" /><text x="23.4" y="6.4" text-anchor="middle"
-                class="globe-label">CR</text>
+              <rect y="-15" width="90" height="30" fill="#000" /><text x="45" y="6.4" text-anchor="middle"
+                class="globe-label">MX·MID</text>
+            </g>
+          </g>
+          <g transform="translate(1207 1037)">
+            <g class="globe-tag">
+              <rect y="-15" width="102" height="30" fill="#000" /><text x="51" y="6.4" text-anchor="middle"
+                class="globe-label">CR·CART</text>
             </g>
           </g>
           <g transform="translate(1456 1162)">
             <g class="globe-tag">
-              <rect y="-15" width="47" height="30" fill="#000" /><text x="23.4" y="6.4" text-anchor="middle"
-                class="globe-label">CO</text>
+              <rect y="-15" width="90" height="30" fill="#000" /><text x="45" y="6.4" text-anchor="middle"
+                class="globe-label">CO·BOG</text>
             </g>
           </g>
           <g transform="translate(1382 1596)">
             <g class="globe-tag">
-              <rect y="-15" width="47" height="30" fill="#000" /><text x="23.4" y="6.4" text-anchor="middle"
-                class="globe-label">PE</text>
+              <rect y="-15" width="90" height="30" fill="#000" /><text x="45" y="6.4" text-anchor="middle"
+                class="globe-label">PE·LIM</text>
+            </g>
+          </g>
+          <g transform="translate(951 585)">
+            <g class="globe-tag">
+              <rect y="-15" width="78" height="30" fill="#000" /><text x="39" y="6.4" text-anchor="middle"
+                class="globe-label">US·TX</text>
+            </g>
+          </g>
+          <g transform="translate(740 632)">
+            <g class="globe-tag globe-tag--left globe-tag--sm">
+              <rect x="-102" y="-15" width="102" height="30" fill="#000" /><text x="-51" y="6.4" text-anchor="middle"
+                class="globe-label">MX·CHIH</text>
+            </g>
+          </g>
+          <g transform="translate(836 686)">
+            <g class="globe-tag globe-tag--left globe-tag--sm">
+              <rect x="-90" y="-15" width="90" height="30" fill="#000" /><text x="-45" y="6.4" text-anchor="middle"
+                class="globe-label">MX·MTY</text>
+            </g>
+          </g>
+          <g transform="translate(902 738)">
+            <g class="globe-tag globe-tag--sm">
+              <rect y="-15" width="114" height="30" fill="#000" /><text x="57" y="6.4" text-anchor="middle"
+                class="globe-label">MX·TAMPS</text>
+            </g>
+          </g>
+          <g transform="translate(810 800)">
+            <g class="globe-tag globe-tag--left globe-tag--sm">
+              <rect x="-90" y="-15" width="90" height="30" fill="#000" /><text x="-45" y="6.4" text-anchor="middle"
+                class="globe-label">MX·QRO</text>
+            </g>
+          </g>
+          <g transform="translate(849 842)">
+            <g class="globe-tag globe-tag--down globe-tag--sm">
+              <rect x="-51" y="0" width="102" height="30" fill="#000" /><text x="0" y="21.4" text-anchor="middle"
+                class="globe-label">MX·CDMX</text>
             </g>
           </g>
         </svg></div>
@@ -2673,8 +2793,8 @@
           <h1 data-i18n="hero.title">Arquitectura e inteligencia para Oracle NetSuite</h1>
         </div>
         <div class="hero__right">
-          <p class="hero__tagline" data-i18n="hero.tagline">Conecto finanzas, fiscal México y operación con SuiteScript
-            2.1 y agentes de IA.</p>
+          <p class="hero__tagline" data-i18n="hero.tagline">Rentabilidad exacta, blindaje fiscal, gestión operativa
+            internacional y decisiones en tiempo real con NetSuite e IA.</p>
           <div class="cta-row">
             <a href="#products" class="cta cta--black"><svg>
                 <use href="#i-arrow" />
@@ -3408,7 +3528,7 @@
 
         'hero.badge': 'Christian Roberto García · Consultor Oracle NetSuite',
         'hero.title': 'Arquitectura e inteligencia para Oracle NetSuite',
-        'hero.tagline': 'Conecto finanzas, fiscal México y operación con SuiteScript 2.1 y agentes de IA.',
+        'hero.tagline': 'Rentabilidad exacta, blindaje fiscal, gestión operativa internacional y decisiones en tiempo real con NetSuite e IA.',
         'hero.cta1': 'Ver soluciones',
         'hero.cta2': 'Agendar conversación',
 
@@ -3561,7 +3681,7 @@
 
         'hero.badge': 'Christian Roberto García · Oracle NetSuite Consultant',
         'hero.title': 'Architecture & intelligence for Oracle NetSuite',
-        'hero.tagline': 'I connect finance, Mexican tax and operations with SuiteScript 2.1 and AI agents.',
+        'hero.tagline': 'Exact profitability, tax resilience, international operations management, and real-time decisions with NetSuite & AI.',
         'hero.cta1': 'Explore systems',
         'hero.cta2': 'Book a conversation',
 
